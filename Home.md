@@ -6,16 +6,6 @@
 
 ***
 
-#### The Promised Neverland
- 
-|---|---|
-| Creador | Kaiu Shirai y Posuka Demizu |
-| Género | Ciencia ficción, drama, fantasía oscura, horror, misterio, suspenso psicológico |
-
-![The Promised Neverland](https://www.tierragamer.com/wp-content/uploads/2019/08/The-Promised-Neverland-Protagonistas-450x300.jpg)
-
-***
-
 ## Argumento
 Ambientada en un futuro distópico en el año 2045, Emma es una niña huérfana de once años que vive en el orfanato _Grace Field House_, junto a otros 37 niños a los que considera sus hermanos, y bajo la custodia de una mujer conocida como «Madre». Los niños de ese hospicio viven felices y disfrutan de los mejores cuidados hasta que cumplen doce años, momento en el que tienen que marcharse de allí.3​ Por norma general visten uniformes blancos, tienen un número de reconocimiento tatuado en el cuello, y hacen exámenes diarios en los que Emma siempre obtiene la máxima puntuación junto a sus mejores amigos Norman y Ray. En su tiempo libre los niños pueden hacer lo que quieran salvo acercarse a dos sitios: la entrada que comunica con el exterior y la verja que delimita el bosque.
 
@@ -24,12 +14,12 @@ Una noche, Emma y Norman infringen la norma de acercarse a la entrada para devol
 ***
 
 ## Personajes
-| Personajes |  Nombre japonés  | Descripción |
-|---|---|---|
-| Emma | エマ | Se trata de una niña de once años de personalidad extrovertida, gran capacidad de aprendizaje, y experta en influir positivamente a quienes la rodean. Además es una persona muy protectora, que considera a los niños del orfanato como su propia familia. | ![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiFzb3J9tDlAhVl0uAKHeIYBOkQjRx6BAgBEAQ&url=https%3A%2F%2Fyakusokunoneverland.fandom.com%2Fes%2Fwiki%2FEmma&psig=AOvVaw31YsIHlJh_09aCzFWFi91I&ust=1572969573901976)  
-| Norman | ノーマン\ | Es considerado el genio del orfanato. Se caracteriza por sus habilidades analíticas, su gusto por la estrategia y su capacidad de deducción. Además posee la suficiente fortaleza mental para tomar cualquier decisión con aplomo, aun en las situaciones más complicadas.|   
-| Ray | レイ | Es el único niño del orfanato que puede rivalizar con Norman. De personalidad solitaria, posee una enorme inteligencia y es tan calculador como tenaz.|
-| Isabella | イザベラ | Es la «Madre» de _Grace Field House_, una mujer joven que se dedica a cuidar a los niños del orfanato, así como supervisar su crecimiento para la recolección de carne humana. Antes de ocupar ese puesto también se crió en un orfanato similar. Aunque a primera vista se muestre muy cariñosa con los niños, en realidad es una persona manipuladora y astuta, que además muestra mucho desapego al trágico destino de sus pupilos.|   
+| Personajes |  Nombre japonés  | Descripción | |
+|---|---|---|---|
+| Emma | エマ | Se trata de una niña de once años de personalidad extrovertida, gran capacidad de aprendizaje, y experta en influir positivamente a quienes la rodean. Además es una persona muy protectora, que considera a los niños del orfanato como su propia familia. | ![](https://vignette.wikia.nocookie.net/yakusokunoneverland/images/0/03/EmmaAnime.png/revision/latest?cb=20180807152853&path-prefix=es) 
+| Norman | ノーマン\ | Es considerado el genio del orfanato. Se caracteriza por sus habilidades analíticas, su gusto por la estrategia y su capacidad de deducción. Además posee la suficiente fortaleza mental para tomar cualquier decisión con aplomo, aun en las situaciones más complicadas.| ![](https://vignette.wikia.nocookie.net/yakusokunoneverland/images/2/2f/NormanAnime.png/revision/latest?cb=20180807152900&path-prefix=es)
+| Ray | レイ | Es el único niño del orfanato que puede rivalizar con Norman. De personalidad solitaria, posee una enorme inteligencia y es tan calculador como tenaz.| ![](https://vignette.wikia.nocookie.net/yakusokunoneverland/images/5/50/RayAnime.png/revision/latest?cb=20180807152901&path-prefix=es)
+| Isabella | イザベラ | Es la «Madre» de _Grace Field House_, una mujer joven que se dedica a cuidar a los niños del orfanato, así como supervisar su crecimiento para la recolección de carne humana. Antes de ocupar ese puesto también se crió en un orfanato similar. Aunque a primera vista se muestre muy cariñosa con los niños, en realidad es una persona manipuladora y astuta, que además muestra mucho desapego al trágico destino de sus pupilos.| ![](https://vignette.wikia.nocookie.net/yakusokunoneverland/images/7/70/IsabellaAnime.png/revision/latest?cb=20180807152856&path-prefix=es)
 
 ***
 
