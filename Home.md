@@ -24,9 +24,9 @@ Una noche, Emma y Norman infringen la norma de acercarse a la entrada para devol
 ***
 
 ## Personajes
-| Personajes |  Nombre japonés  | Descripción
+| Personajes |  Nombre japonés  | Descripción |
 |---|---|---|
-| Emma | エマ | Se trata de una niña de once años de personalidad extrovertida, gran capacidad de aprendizaje, y experta en influir positivamente a quienes la rodean. Además es una persona muy protectora, que considera a los niños del orfanato como su propia familia. |   
+| Emma | エマ | Se trata de una niña de once años de personalidad extrovertida, gran capacidad de aprendizaje, y experta en influir positivamente a quienes la rodean. Además es una persona muy protectora, que considera a los niños del orfanato como su propia familia. | ![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiFzb3J9tDlAhVl0uAKHeIYBOkQjRx6BAgBEAQ&url=https%3A%2F%2Fyakusokunoneverland.fandom.com%2Fes%2Fwiki%2FEmma&psig=AOvVaw31YsIHlJh_09aCzFWFi91I&ust=1572969573901976)  
 | Norman | ノーマン\ | Es considerado el genio del orfanato. Se caracteriza por sus habilidades analíticas, su gusto por la estrategia y su capacidad de deducción. Además posee la suficiente fortaleza mental para tomar cualquier decisión con aplomo, aun en las situaciones más complicadas.|   
 | Ray | レイ | Es el único niño del orfanato que puede rivalizar con Norman. De personalidad solitaria, posee una enorme inteligencia y es tan calculador como tenaz.|
 | Isabella | イザベラ | Es la «Madre» de _Grace Field House_, una mujer joven que se dedica a cuidar a los niños del orfanato, así como supervisar su crecimiento para la recolección de carne humana. Antes de ocupar ese puesto también se crió en un orfanato similar. Aunque a primera vista se muestre muy cariñosa con los niños, en realidad es una persona manipuladora y astuta, que además muestra mucho desapego al trágico destino de sus pupilos.|   
